@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双线潮汐 · 工程起点</title>
+<style>
+*{box-sizing:border-box}body{margin:3vw auto;width:min(94%,1140px);background:#081d28;color:#eef8e6;font:16px system-ui}
+canvas{width:100%;display:block}button{border:none;border-radius:8px;padding:12px;background:#75e4c6;font:inherit;color:#09212d;touch-action:none}
+footer{display:flex;flex-wrap:wrap;gap:6px}p{line-height:1.6}
+</style></head><body>
+<h1>双线潮汐 · 工程起点</h1>
+<p>用方向键或触摸按钮检查输入。黄色标记只在发车区移动。题目要求见 brief/README.md。</p>
+<canvas id="map" width="1200" height="610" aria-label="初始赛道与输入标记"></canvas>
+<p id="readout"></p><footer><button data-k="ArrowLeft">← 左</button><button data-k="ArrowRight">→ 右</button><button data-k="ArrowUp">↑ 油门</button><button data-k="ArrowDown">↓ 制动</button></footer>
+<script src="course.js"></script><script src="sandbox.js"></script></body></html>

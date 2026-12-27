@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081922">
+<title>双线潮汐 · Twin Tide</title>
+<link rel="stylesheet" href="skin.css">
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><b>»</b> TWIN TIDE <small> / 港湾计时赛</small></div>
+  <nav><button id="pause">暂停 P</button><button id="retry">重跑 R</button><button id="clear">清除纪录</button></nav>
+</header>
+<section class="gauges" aria-label="比赛状态">
+  <div><small>圈次 / 有效</small><strong id="lap">1 / 0</strong></div>
+  <div><small>当前路段</small><strong id="sector">发车直道</strong></div>
+  <div><small>计时门</small><strong id="gates">0 / 5</strong></div>
+  <div><small>本圈用时</small><strong id="lapTime">00:00.00</strong></div>
+  <div><small>推力 / 车速</small><strong id="boost">0 km/h</strong></div>
+  <div><small>个人最佳</small><strong id="best">--:--.--</strong></div>
+</section>
+<section class="stage">
+  <canvas width="1200" height="610" id="track" aria-label="港湾俯视赛道。顺时针经过五个门，完成两圈。"></canvas>
+</section>
+<div class="strip"><span id="tip" role="status">按 ↑ 或踩油门发车</span><span id="summary">右侧内线 · 绿色捷径 · 红色路障</span></div>
+<section class="controls" aria-label="驾驶操作">
+  <button data-key="1" id="left">← 外线</button><button data-key="2" id="right">内线 →</button>
+  <button data-key="8" id="brake">↓ 制动 / 倒车</button><button data-key="4" id="gas">↑ 油门</button>
+</section>
+<details>
+  <summary>驾驶提示与挑战目标</summary>
+  <p>赛车自动沿路前进。按住 ↑ 或 W 给油，← → 或 A D 做局部侧移。车头朝下时，右转在屏幕上指向左侧。按住 ↓ 或 S 减速并倒车。触屏可以同时按住油门与方向。</p>
+  <p>依次穿过 1–5 号门的两根灯柱之间。漏门后本圈作废，过线重跑，总时钟不清零。第一圈在 A 分岔提前靠右，第二圈在 B 分岔靠右。关闭的捷径会自动导流到外线。青色箭头会加速，红色障碍或擦栏会增加罚时。</p>
+  <p>挑战金标要在 21 秒以内跑完两圈，且没有碰撞。重跑保留个人最佳与浅蓝影车，清除纪录只删除本游戏的成绩。失去焦点时自动暂停。</p>
+</details>
+</main>
+<script src="course.js"></script>
+<script src="race.js"></script>
+<script src="paint.js"></script>
+<script src="driver.js"></script>
+</body></html>

@@ -1,0 +1,21 @@
+T01 finish 1070 laps [ 554, 516 ] gate ticks 106,237,365,460,526,636,750,868,976,1042
+T03 delta 0 pads 6 hits 0
+T10 baseline 00:25.58 frame 1295 hits 4
+✔ T01 two valid laps in order, only second finish ends race (9.5775ms)
+✔ T02 missing a gate voids the lap, recovery keeps elapsed time (4.8868ms)
+✔ T03 replay best from persisted inputs, compare all gates and finish ticks (9.4467ms)
+✔ T04 reverse crossing or oscillating across finish never counts (0.5726ms)
+✔ T05 swept timing gate hit once at speed, repeat crossing ignored (0.523ms)
+✔ T06 rail and hazard slow the car, cancel boost and add distinct penalties (0.2204ms)
+✔ T07 boost expires at 64 ticks, same pad is not farmable in reverse (0.2542ms)
+✔ T08 pause freezes 120 ticks, new run clears penalties and tape stays independent (1.3031ms)
+✔ T09 short lines depend on both lap and lane, locked route cannot be forced (0.4072ms)
+✔ T10 arc distance, endpoint continuity and full throttle baseline (3.8049ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.1044
